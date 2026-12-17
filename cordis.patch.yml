@@ -1,0 +1,4 @@
+- insert:
+    - id: project-blueprint
+      name: '@local/project-blueprint'
+      config: {}

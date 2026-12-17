@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Project blueprint">
+  <rect width="64" height="64" rx="14" fill="#247bbf"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 13v23"/>
+    <path d="M17 19h13"/>
+    <path d="M30 19v11"/>
+    <path d="M17 26h7"/>
+  </g>
+  <circle cx="17" cy="13" r="3" fill="#ffffff" stroke="none"/>
+  <circle cx="30" cy="19" r="3" fill="#ffffff" stroke="none"/>
+  <circle cx="30" cy="30" r="3" fill="#ffffff" stroke="none"/>
+  <circle cx="24" cy="26" r="3" fill="#ffffff" stroke="none"/>
+  <path d="M34 40l9-2.2" stroke="#ffffff" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <polygon points="41,34.4 46,38.2 41,42" fill="#ffffff"/>
+  <rect x="41" y="27" width="11" height="6.5" rx="2" fill="#ffffff"/>
+  <rect x="41" y="39" width="11" height="6.5" rx="2" fill="#ffffff" opacity="0.55"/>
+</svg>
